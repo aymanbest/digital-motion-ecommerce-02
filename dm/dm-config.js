@@ -1,0 +1,1 @@
+window.DM_DEMO={"id":"ecommerce-02","name":"Outre","niche":{"en":"Online stores & fashion","fr":"E-commerce & mode","ar":"المتاجر الإلكترونية والموضة"},"whatsapp":"212644490110","home":"https://www.digital-motion.ma/{lang}/work/#demos"};
